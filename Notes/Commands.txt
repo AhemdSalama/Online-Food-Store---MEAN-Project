@@ -13,3 +13,12 @@ ng serve -o
 ## remove git from the folder or project 
 rm -rf .git
 
+<--- Upload the data on GitHub and connect the Project with Git --->
+- initialize the git from the left menu
+- commit it with message
+- publish the files and this will add them to the repo and create it
+
+--> Add new componenet
+ng g c <component name>
+
+--> Clear everything inside the browser
