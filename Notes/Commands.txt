@@ -1,0 +1,15 @@
+## Install angular CLI 
+npm install -g @angular/cli 
+
+## Get angular version 
+ng --version
+
+## Create Angular App 
+ng new frontend --skip-tests
+
+## Run the server and open it on the browser 
+ng serve -o
+
+## remove git from the folder or project 
+rm -rf .git
+
